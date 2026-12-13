@@ -302,9 +302,33 @@ function refresh(force) {
 //  Matches (live / upcoming / results)
 // =====================================================================
 let scores = store.get('c:scoresMem', null);
+// Live and just-finished matches come from currentMatches (it marks a match live as soon as it starts);
+// cricScore adds the wider list of upcoming fixtures and results.
+function fromCurrent(m) {
+  const ti = (n) => (m.teamInfo || []).find((x) => x.name === n) || {};
+  const sc = (n) => (m.score || []).filter((s) => String(s.inning || '').toLowerCase().startsWith(String(n).toLowerCase()))
+    .map((s) => `${s.r}/${s.w} (${s.o})`).join(' & ');
+  const [t1 = '', t2 = ''] = m.teams || [];
+  const parts = String(m.name || '').split(',');
+  return {
+    id: m.id, dateTimeGMT: m.dateTimeGMT, matchType: m.matchType, status: m.status,
+    ms: m.matchEnded ? 'result' : m.matchStarted ? 'live' : 'fixture',
+    t1: t1 + (ti(t1).shortname ? ` [${ti(t1).shortname}]` : ''), t2: t2 + (ti(t2).shortname ? ` [${ti(t2).shortname}]` : ''),
+    t1s: sc(t1), t2s: sc(t2), t1img: ti(t1).img, t2img: ti(t2).img,
+    series: parts.length > 2 ? parts.slice(2).join(',').trim() : (m.name || ''),
+  };
+}
 async function getScores(force) {
   const live = scores && scores.some((m) => m.ms === 'live');
-  scores = (await api('cricScore', {}, live ? liveMin() * 60 : 15 * 60, force)) || [];
+  const [cur, cs] = await Promise.all([
+    api('currentMatches', { offset: 0 }, live ? liveMin() * 60 : 5 * 60, force).catch(() => null),
+    api('cricScore', {}, 30 * 60, force).catch(() => null),
+  ]);
+  if (!cur && !cs) return api('cricScore', {}, 30 * 60, force); // shows the real error
+  const byId = new Map();
+  (cs || []).forEach((m) => byId.set(m.id, m));
+  (cur || []).forEach((m) => { const c = fromCurrent(m); const old = byId.get(c.id); byId.set(c.id, old ? Object.assign({}, old, c, { series: old.series || c.series, t1img: c.t1img || old.t1img, t2img: c.t2img || old.t2img }) : c); });
+  scores = [...byId.values()];
   return scores;
 }
 function scoreCard(m) {
