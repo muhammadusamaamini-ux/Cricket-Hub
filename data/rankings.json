@@ -1,0 +1,97 @@
+{
+ "updated": "2026-12-13T16:30:00+05:00",
+ "asOf": {
+  "teams_test": "1 Dec 2026"
+ },
+ "teams": {
+  "test": [
+   {
+    "pos": 1,
+    "name": "South Africa",
+    "matches": 26,
+    "points": 3262,
+    "rating": 125
+   },
+   {
+    "pos": 2,
+    "name": "Australia",
+    "matches": 31,
+    "points": 3787,
+    "rating": 122
+   },
+   {
+    "pos": 3,
+    "name": "New Zealand",
+    "matches": 25,
+    "points": 2651,
+    "rating": 106
+   },
+   {
+    "pos": 4,
+    "name": "India",
+    "matches": 32,
+    "points": 3360,
+    "rating": 105
+   },
+   {
+    "pos": 5,
+    "name": "England",
+    "matches": 36,
+    "points": 3658,
+    "rating": 102
+   },
+   {
+    "pos": 6,
+    "name": "West Indies",
+    "matches": 30,
+    "points": 2339,
+    "rating": 78
+   },
+   {
+    "pos": 7,
+    "name": "Pakistan",
+    "matches": 26,
+    "points": 1948,
+    "rating": 75
+   },
+   {
+    "pos": 8,
+    "name": "Bangladesh",
+    "matches": 31,
+    "points": 2227,
+    "rating": 72
+   },
+   {
+    "pos": 9,
+    "name": "Sri Lanka",
+    "matches": 22,
+    "points": 1547,
+    "rating": 70
+   },
+   {
+    "pos": 10,
+    "name": "Zimbabwe",
+    "matches": 13,
+    "points": 217,
+    "rating": 17
+   }
+  ],
+  "odi": [],
+  "t20i": []
+ },
+ "batting": {
+  "test": [],
+  "odi": [],
+  "t20i": []
+ },
+ "bowling": {
+  "test": [],
+  "odi": [],
+  "t20i": []
+ },
+ "allround": {
+  "test": [],
+  "odi": [],
+  "t20i": []
+ }
+}

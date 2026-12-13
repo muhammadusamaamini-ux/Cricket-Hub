@@ -123,12 +123,48 @@ public class MainActivity extends Activity {
         }
     }
 
+    private void reply(String id, int code, String body) {
+        final String js = "window.__http&&__http(" + org.json.JSONObject.quote(id) + "," + code + ","
+                + org.json.JSONObject.quote(body) + ")";
+        runOnUiThread(() -> { if (web != null) web.evaluateJavascript(js, null); });
+    }
+
     private class Bridge {
         @JavascriptInterface
         public String version() { return "build " + Updater.installedBuild(MainActivity.this); }
 
         @JavascriptInterface
         public void checkUpdates() { runOnUiThread(() -> Updater.check(MainActivity.this)); }
+
+        /** Reads cricket data (your CricketData.org key) and the daily lists from your GitHub. */
+        @JavascriptInterface
+        public void httpGet(String url, String id) {
+            if (url == null || !(url.startsWith("https://api.cricapi.com/") || url.startsWith("https://raw.githubusercontent.com/muhammadusamaamini-ux/"))) {
+                reply(id, 0, "");
+                return;
+            }
+            new Thread(() -> {
+                int code = 0;
+                String body = "";
+                try {
+                    java.net.HttpURLConnection con = (java.net.HttpURLConnection) new java.net.URL(url).openConnection();
+                    con.setConnectTimeout(15000);
+                    con.setReadTimeout(30000);
+                    con.setRequestProperty("User-Agent", "CricketHub-Android");
+                    code = con.getResponseCode();
+                    java.io.InputStream in = code >= 400 ? con.getErrorStream() : con.getInputStream();
+                    if (in != null) {
+                        java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream();
+                        byte[] buf = new byte[16384];
+                        int n;
+                        while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+                        in.close();
+                        body = out.toString("UTF-8");
+                    }
+                } catch (Exception ignored) { }
+                reply(id, code, body);
+            }).start();
+        }
 
         @JavascriptInterface
         public void open(String url) {

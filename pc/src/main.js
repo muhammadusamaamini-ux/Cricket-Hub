@@ -1,5 +1,5 @@
 // Cricket Hub for Windows — main process: the window, opening official links, match reminders and app updates.
-const { app, BrowserWindow, ipcMain, dialog, Notification, Menu, Tray, shell, nativeImage } = require('electron');
+const { app, BrowserWindow, ipcMain, dialog, Notification, Menu, Tray, shell, nativeImage, net } = require('electron');
 const path = require('path');
 const fs = require('fs');
 
@@ -95,6 +95,16 @@ function openLink(url) {
   if (typeof url === 'string' && /^https:\/\//.test(url)) shell.openExternal(url);
 }
 ipcMain.handle('link:open', (e, url) => openLink(url));
+
+// ---------- cricket data (your CricketData.org key) and the daily lists from your GitHub ----------
+ipcMain.handle('http:get', async (e, url) => {
+  const u = String(url || '');
+  if (!/^https:\/\/(api\.cricapi\.com\/|raw\.githubusercontent\.com\/muhammadusamaamini-ux\/)/.test(u)) return { status: 0, text: '' };
+  try {
+    const r = await net.fetch(u, { headers: { 'User-Agent': 'CricketHub-PC' } });
+    return { status: r.status, text: await r.text() };
+  } catch (err) { return { status: 0, text: '' }; }
+});
 
 // ---------- match reminders ----------
 let timers = [];
