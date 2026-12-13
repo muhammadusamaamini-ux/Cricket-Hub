@@ -1,0 +1,99 @@
+{
+  "updated": "2026-12-13T15:40:00+05:00",
+  "note": "",
+  "platforms": {
+    "tamasha": { "name": "Tamasha", "url": "https://tamashaweb.com" },
+    "myco": { "name": "Myco", "url": "https://myco.io" },
+    "tapmad": { "name": "Tapmad", "url": "https://www.tapmad.com" },
+    "aryzap": { "name": "ARY Zap", "url": "https://www.aryzap.com" },
+    "ptvsports": { "name": "PTV Sports", "tv": true },
+    "geosuper": { "name": "Geo Super", "tv": true },
+    "asports": { "name": "A Sports", "tv": true }
+  },
+  "matches": [
+    {
+      "id": "pak-ire-2027-odi1",
+      "series": "Ireland tour of Pakistan 2027",
+      "title": "Pakistan vs Ireland, 1st ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2027-01-20T10:30:00+05:00",
+      "venue": "Gaddafi Stadium, Lahore",
+      "watch": [
+        { "p": "tamasha", "free": null, "rank": 1, "note": "Streaming rights for Pakistan's 2026-27 home season. Free or paid not confirmed yet." },
+        { "p": "ptvsports", "free": true, "note": "TV rights for Pakistan's home internationals. Free on regular TV." }
+      ],
+      "note": "Start time may change; Claude re-checks closer to the match."
+    },
+    {
+      "id": "pak-ire-2027-odi2",
+      "series": "Ireland tour of Pakistan 2027",
+      "title": "Pakistan vs Ireland, 2nd ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2027-01-22T10:30:00+05:00",
+      "venue": "Gaddafi Stadium, Lahore",
+      "watch": [
+        { "p": "tamasha", "free": null, "rank": 1, "note": "Streaming rights for Pakistan's 2026-27 home season. Free or paid not confirmed yet." },
+        { "p": "ptvsports", "free": true, "note": "TV rights for Pakistan's home internationals. Free on regular TV." }
+      ],
+      "note": "Start time may change; Claude re-checks closer to the match."
+    },
+    {
+      "id": "pak-ire-2027-odi3",
+      "series": "Ireland tour of Pakistan 2027",
+      "title": "Pakistan vs Ireland, 3rd ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2027-01-24T10:30:00+05:00",
+      "venue": "Gaddafi Stadium, Lahore",
+      "watch": [
+        { "p": "tamasha", "free": null, "rank": 1, "note": "Streaming rights for Pakistan's 2026-27 home season. Free or paid not confirmed yet." },
+        { "p": "ptvsports", "free": true, "note": "TV rights for Pakistan's home internationals. Free on regular TV." }
+      ],
+      "note": "Start time may change; Claude re-checks closer to the match."
+    },
+    {
+      "id": "psl12-opener",
+      "series": "HBL PSL 12 (2027)",
+      "title": "PSL 12 opening match",
+      "format": "t20",
+      "kind": "match",
+      "start": "2027-03-18T20:00:00+05:00",
+      "timeTBA": true,
+      "venue": "Arbab Niaz Stadium, Peshawar",
+      "watch": [],
+      "note": "PSL 12 runs 18 March to 2 May 2027. The full fixture list and the streaming partners haven't been announced yet."
+    }
+  ],
+  "series": [
+    {
+      "id": "pak-home-2026-27",
+      "name": "Pakistan home season 2026-27",
+      "dates": "October 2026 to March 2027",
+      "watch": [ { "p": "tamasha", "free": null }, { "p": "ptvsports", "free": true } ],
+      "note": "Tamasha has the streaming rights and PTV the TV rights for Pakistan's home internationals this season."
+    },
+    {
+      "id": "pcb-domestic-2026-27",
+      "name": "PCB domestic season 2026-27 (men's and women's)",
+      "dates": "2026-27 season",
+      "watch": [ { "p": "tapmad", "free": null }, { "p": "tamasha", "free": null } ],
+      "note": "Tapmad holds the streaming rights, with Tamasha as its partner."
+    },
+    {
+      "id": "icc-events-2027",
+      "name": "ICC events (until 2027)",
+      "dates": "All ICC tournaments",
+      "watch": [ { "p": "myco", "free": null }, { "p": "tamasha", "free": null }, { "p": "tapmad", "free": null }, { "p": "aryzap", "free": null }, { "p": "ptvsports", "free": true }, { "p": "geosuper", "free": true } ],
+      "note": "Myco is the main digital rights holder in Pakistan; PTV and Geo Super show them on TV."
+    },
+    {
+      "id": "psl12",
+      "name": "HBL PSL 12",
+      "dates": "18 March to 2 May 2027",
+      "watch": [],
+      "note": "Streaming and TV partners not announced yet. Last season (PSL 11) was on Tapmad, Tamasha and Myco, and on PTV Sports, A Sports, Geo Super and Ten Sports on TV."
+    }
+  ]
+}

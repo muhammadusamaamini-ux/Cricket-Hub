@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- The page may only read the match list from GitHub. Watch links open outside, in the official app or browser. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://raw.githubusercontent.com">
+<title>Cricket Hub</title>
+<style>
+:root{
+  --bg:#0b1512; --panel:#10201b; --card:#142822; --line:#21392f; --text:#eaf2ee; --muted:#8fa89c;
+  --accent:#f2c14e; --green:#3ecf8e; --greenbg:#12382a; --red:#ff7a7a; --redbg:#3a1a1c; --grey:#2a3a34; --live:#ff4d5e;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{overscroll-behavior:none;user-select:none;-webkit-user-select:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+.app{display:flex;flex-direction:column;height:100%;max-width:760px;margin:0 auto}
+header{display:flex;align-items:center;gap:10px;padding:16px 16px 6px}
+header h1{font-size:24px;margin:0;flex:1;letter-spacing:-.3px}
+header h1 span{color:var(--accent)}
+.icon-btn{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:var(--muted)}
+.icon-btn:active{background:var(--card)}
+.sub{padding:0 16px 8px;color:var(--muted);font-size:13px}
+.tabs{display:flex;gap:8px;padding:6px 16px 10px}
+.tab{padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px;color:var(--muted)}
+.tab.on{background:var(--accent);border-color:var(--accent);color:#1b1503;font-weight:700}
+.list{flex:1;overflow-y:auto;padding:2px 16px 40px;touch-action:pan-y}
+.day{margin:16px 4px 8px;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px}
+.card .ser{font-size:12.5px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.card .ttl{font-size:17px;font-weight:700;margin:3px 0 2px}
+.card .when{font-size:13.5px;color:var(--muted)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.b{font-size:12.5px;padding:4px 9px;border-radius:999px;background:var(--grey);color:var(--text)}
+.b.free{background:var(--greenbg);color:var(--green);font-weight:700}
+.b.paid{background:var(--redbg);color:var(--red)}
+.b.live{background:var(--live);color:#fff;font-weight:700}
+.b.show{background:#2c2550;color:#c9b8ff}
+.row{display:flex;gap:8px;margin-top:12px}
+.btn{flex:1;padding:11px 12px;border-radius:12px;background:var(--accent);color:#1b1503;font-weight:700;font-size:15px;text-align:center}
+.btn.ghost{background:var(--panel);color:var(--text);border:1px solid var(--line);font-weight:600}
+.btn.small{flex:none;padding:9px 14px;font-size:14px}
+.bell{flex:none;width:46px;border-radius:12px;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;color:var(--muted)}
+.bell.on{color:var(--accent);border-color:var(--accent)}
+.empty{color:var(--muted);text-align:center;padding:40px 20px;line-height:1.6}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+.veil{position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .2s}
+.veil.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-width:760px;margin:0 auto;background:var(--panel);border-radius:20px 20px 0 0;max-height:88%;display:flex;flex-direction:column;transform:translateY(105%);transition:transform .22s ease-out}
+.sheet.on{transform:none}
+.sheet .grab{width:42px;height:5px;border-radius:3px;background:var(--line);margin:10px auto 4px}
+.sheet h2{margin:6px 18px 2px;font-size:19px}
+.sheet .body{overflow-y:auto;padding:8px 18px 28px}
+.opt{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:8px}
+.opt .n{font-weight:700}
+.opt .t{flex:1;min-width:0}
+.opt small{display:block;color:var(--muted);font-size:13px}
+.set{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-top:8px;width:100%;text-align:left}
+.set .t{flex:1}
+.set small{display:block;color:var(--muted);font-size:13px}
+select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:8px;font:inherit}
+.toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(20px);background:#fff;color:#111;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:all .2s;max-width:90%}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.spin{animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes slideL{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+@keyframes slideR{from{transform:translateX(-40px);opacity:0}to{transform:none;opacity:1}}
+.list.slL{animation:slideL .18s ease-out}.list.slR{animation:slideR .18s ease-out}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-gear" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-bellon" viewBox="0 0 24 24"><path fill="currentColor" d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0z"/></symbol>
+</svg>
+
+<div class="app">
+  <header>
+    <h1>Cricket <span>Hub</span></h1>
+    <button class="icon-btn" id="h-ref" title="Refresh"><svg width="22" height="22"><use href="#i-refresh"/></svg></button>
+    <button class="icon-btn" id="h-set" title="Settings"><svg width="22" height="22"><use href="#i-gear"/></svg></button>
+  </header>
+  <div class="sub" id="sub">Loading matches…</div>
+  <div class="tabs" id="tabs"></div>
+  <div class="list" id="list"></div>
+</div>
+
+<div class="veil" id="veil"></div>
+
+<div class="sheet" id="sh-m">
+  <div class="grab"></div>
+  <h2 id="m-t"></h2>
+  <div class="body" id="m-b"></div>
+</div>
+
+<div class="sheet" id="sh-s">
+  <div class="grab"></div>
+  <h2>Settings</h2>
+  <div class="body">
+    <button class="set" id="s-upd"><span class="t">Check for updates<small id="s-ver">build</small></span></button>
+    <div class="set"><span class="t">Match reminder<small>For matches with the bell on</small></span>
+      <select id="s-lead"><option value="5">5 min before</option><option value="15">15 min before</option><option value="30">30 min before</option><option value="60">1 hour before</option></select></div>
+    <button class="set" id="s-notif"><span class="t">Allow notifications<small>Needed for match reminders</small></span></button>
+    <div class="note" style="line-height:1.55;margin-top:16px">
+      <b>How "Watch" works.</b> Claude checks the official platforms (Tamasha, Myco, Tapmad, ARY Zap, PTV Sports, official YouTube channels) every day
+      and writes down which one is showing each match and whether it's free. Watch opens the free official one.
+      If a match is only on paid platforms, you'll see them all with "Paid" so you can choose.
+      Only official, licensed platforms are listed.
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+'use strict';
+// =====================================================================
+//  Phone / PC helpers
+// =====================================================================
+const A = window.CricketAndroid, W = window.cricketPC;
+const P = {
+  version: () => (A ? Promise.resolve(A.version()) : W ? W.version().then((v) => 'build ' + String(v).split('.').pop()) : Promise.resolve('web')),
+  checkUpdates: () => (A ? A.checkUpdates() : W ? W.checkUpdates() : toast('Updates work in the installed app.')),
+  open: (url) => (A ? A.open(url) : W ? W.open(url) : window.open(url, '_blank', 'noopener')),
+  setAlerts: (list) => { const s = JSON.stringify(list); if (A) A.setAlerts(s); else if (W) W.setAlerts(s); },
+  canNotify: () => (A ? A.canNotify() : true),
+  askNotify: () => { if (A) A.askNotify(); },
+};
+
+const DATA_URL = 'https://raw.githubusercontent.com/muhammadusamaamini-ux/Cricket-Hub/main/data/matches.json';
+const TZ = 'Asia/Karachi';
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const store = {
+  get: (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* ignore */ } },
+};
+let toastT = 0;
+function toast(t) { const el = $('toast'); el.textContent = t; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), 2400); }
+
+let data = store.get('data', null);
+let follow = new Set(store.get('follow', []));
+let tab = 'upcoming';
+const TABS = [['upcoming', 'Upcoming'], ['following', 'Following'], ['series', 'Series']];
+
+// =====================================================================
+//  Loading the match list
+// =====================================================================
+async function load(manual) {
+  lastLoad = Date.now();
+  const btn = $('h-ref').querySelector('svg');
+  btn.classList.add('spin');
+  try {
+    const r = await fetch(DATA_URL + '?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const j = await r.json();
+    if (!j || !Array.isArray(j.matches)) throw new Error('bad data');
+    data = j; store.set('data', j);
+    if (manual) toast('Up to date');
+  } catch (e) {
+    if (manual || !data) toast(data ? "Couldn't refresh. Showing the last saved list." : "Couldn't load matches. Check your internet.");
+  }
+  btn.classList.remove('spin');
+  render();
+  syncAlerts();
+}
+
+// =====================================================================
+//  Time helpers (Pakistan time)
+// =====================================================================
+const t = (iso) => (iso ? new Date(iso).getTime() : NaN);
+const dayKey = (ms) => new Date(ms).toLocaleDateString('en-CA', { timeZone: TZ });
+function dayLabel(ms) {
+  const k = dayKey(ms), today = dayKey(Date.now()), tom = dayKey(Date.now() + 864e5);
+  if (k === today) return 'Today';
+  if (k === tom) return 'Tomorrow';
+  return new Date(ms).toLocaleDateString('en-GB', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+}
+const clock = (ms) => new Date(ms).toLocaleTimeString('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' });
+function countdown(ms) {
+  const m = Math.round((ms - Date.now()) / 60000);
+  if (m <= 0 || m > 48 * 60) return '';
+  if (m < 60) return 'in ' + m + ' min';
+  return 'in ' + Math.floor(m / 60) + 'h ' + (m % 60) + 'm';
+}
+function ago(iso) {
+  const m = Math.round((Date.now() - t(iso)) / 60000);
+  if (!isFinite(m)) return '';
+  if (m < 2) return 'just now';
+  if (m < 60) return m + ' min ago';
+  if (m < 48 * 60) return Math.round(m / 60) + 'h ago';
+  return Math.round(m / 1440) + ' days ago';
+}
+const endOf = (m) => (m.end ? t(m.end) : t(m.start) + ({ test: 5 * 8.5, odi: 8.5, t20: 3.75, show: 1.5 }[m.format] || 8) * 36e5);
+const isLive = (m) => { const s = t(m.start); return isFinite(s) && s <= Date.now() && Date.now() < endOf(m); };
+
+// =====================================================================
+//  Where to watch
+// =====================================================================
+const plat = (k) => (data && data.platforms && data.platforms[k]) || { name: k };
+// The free official option to open first: a free stream with a link, best first.
+function bestFree(m) {
+  return (m.watch || []).filter((w) => w.free === true && (w.url || plat(w.p).url)).sort((a, b) => (a.rank || 9) - (b.rank || 9))[0] || null;
+}
+function freeTv(m) { return (m.watch || []).find((w) => w.free === true && plat(w.p).tv && !(w.url || plat(w.p).url)); }
+function badges(m) {
+  const out = [];
+  if (isLive(m)) out.push('<span class="b live">● LIVE</span>');
+  if (m.kind === 'show') out.push('<span class="b show">Pre-match show</span>');
+  const f = bestFree(m);
+  if (f) out.push(`<span class="b free">Free on ${esc(plat(f.p).name)}</span>`);
+  else if (freeTv(m)) out.push(`<span class="b free">Free on TV: ${esc(plat(freeTv(m).p).name)}</span>`);
+  const w = m.watch || [];
+  if (!w.length) out.push('<span class="b">Where to watch: not announced yet</span>');
+  else if (!f && w.some((x) => x.free === false) && !w.some((x) => x.free === true)) out.push('<span class="b paid">Paid only</span>');
+  else if (!f && w.every((x) => x.free == null)) out.push(`<span class="b">On ${esc(w.map((x) => plat(x.p).name).join(', '))}</span>`);
+  return out.join('');
+}
+
+function watch(m) {
+  const f = bestFree(m);
+  if (f) { P.open(f.url || plat(f.p).url); return; }
+  openMatch(m.id);
+}
+
+// =====================================================================
+//  Screens
+// =====================================================================
+function upcoming() {
+  if (!data) return [];
+  const now = Date.now();
+  return data.matches.filter((m) => isFinite(t(m.start)) && endOf(m) > now).sort((a, b) => t(a.start) - t(b.start));
+}
+
+function card(m) {
+  const s = t(m.start), on = follow.has(m.id), cd = countdown(s);
+  return `<div class="card" data-id="${esc(m.id)}">
+    <div class="ser">${esc(m.series || '')}</div>
+    <div class="ttl">${esc(m.title)}</div>
+    <div class="when">${m.timeTBA ? 'Time to be announced' : esc(clock(s)) + ' (Pakistan time)'}${cd && !isLive(m) ? ' · ' + cd : ''}${m.venue ? ' · ' + esc(m.venue) : ''}</div>
+    <div class="badges">${badges(m)}</div>
+    <div class="row">
+      <button class="btn" data-w="${esc(m.id)}">${bestFree(m) ? '▶ Watch free' : 'Where to watch'}</button>
+      <button class="bell${on ? ' on' : ''}" data-f="${esc(m.id)}" title="Remind me"><svg width="22" height="22"><use href="#i-${on ? 'bellon' : 'bell'}"/></svg></button>
+    </div>
+  </div>`;
+}
+
+function render() {
+  $('tabs').innerHTML = TABS.map(([k, n]) => `<button class="tab${tab === k ? ' on' : ''}" data-t="${k}">${n}</button>`).join('');
+  $('tabs').querySelectorAll('.tab').forEach((b) => (b.onclick = () => { tab = b.dataset.t; render(); }));
+  $('sub').textContent = data ? 'Where-to-watch checked ' + ago(data.updated) + (data.note ? ' · ' + data.note : '') : 'Loading matches…';
+  const list = $('list');
+  if (!data) { list.innerHTML = '<div class="empty">Loading…</div>'; return; }
+
+  if (tab === 'series') {
+    const ser = data.series || [];
+    list.innerHTML = ser.length ? ser.map((s) => `<div class="card">
+        <div class="ttl">${esc(s.name)}</div>
+        <div class="when">${esc(s.dates || '')}</div>
+        <div class="badges">${(s.watch || []).map((w) => `<span class="b ${w.free === true ? 'free' : w.free === false ? 'paid' : ''}">${esc(plat(w.p).name)}${w.free === true ? ' · free' : w.free === false ? ' · paid' : ''}</span>`).join('') || '<span class="b">Not announced yet</span>'}</div>
+        ${s.note ? `<div class="note">${esc(s.note)}</div>` : ''}
+      </div>`).join('') : '<div class="empty">No series listed yet.</div>';
+    return;
+  }
+
+  let items = upcoming();
+  if (tab === 'following') items = items.filter((m) => follow.has(m.id));
+  if (!items.length) {
+    list.innerHTML = tab === 'following'
+      ? '<div class="empty">Tap the bell on a match to follow it.<br>You\'ll get a reminder before it starts.</div>'
+      : '<div class="empty">No upcoming matches in the list yet.<br>Claude adds new ones every day.</div>';
+    return;
+  }
+  const live = items.filter(isLive), rest = items.filter((m) => !isLive(m));
+  let html = live.length ? '<div class="day">Live now</div>' + live.map(card).join('') : '';
+  let last = '';
+  rest.forEach((m) => {
+    const k = dayKey(t(m.start));
+    if (k !== last) { html += `<div class="day">${esc(dayLabel(t(m.start)))}</div>`; last = k; }
+    html += card(m);
+  });
+  list.innerHTML = html;
+  list.querySelectorAll('[data-w]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); const m = byId(b.dataset.w); if (m) watch(m); }));
+  list.querySelectorAll('[data-f]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); toggleFollow(b.dataset.f); }));
+  list.querySelectorAll('.card[data-id]').forEach((c) => (c.onclick = () => openMatch(c.dataset.id)));
+}
+const byId = (id) => data && data.matches.find((m) => m.id === id);
+
+function toggleFollow(id) {
+  if (follow.has(id)) { follow.delete(id); toast('Reminder off'); }
+  else {
+    follow.add(id);
+    if (!P.canNotify()) { P.askNotify(); toast('Allow notifications to get the reminder'); } else toast('You\'ll get a reminder before it starts');
+  }
+  store.set('follow', [...follow]);
+  render(); syncAlerts();
+  if ($('sh-m').classList.contains('on')) openMatch(id);
+}
+
+// Reminders for followed matches, set on the phone / PC.
+function syncAlerts() {
+  if (!data) return;
+  const lead = +store.get('lead', 15);
+  const list = data.matches.filter((m) => follow.has(m.id) && !m.timeTBA && t(m.start) > Date.now()).map((m) => {
+    const f = bestFree(m), tv = freeTv(m);
+    return {
+      id: m.id,
+      title: (lead >= 60 ? 'Starts in 1 hour: ' : `Starts in ${lead} min: `) + m.title,
+      text: f ? `Watch free on ${plat(f.p).name}. Tap to open Cricket Hub.` : tv ? `Free on TV: ${plat(tv.p).name}.` : 'Tap to see where to watch.',
+      at: t(m.start) - lead * 60000,
+    };
+  });
+  P.setAlerts(list);
+}
+
+// =====================================================================
+//  Sheets
+// =====================================================================
+const sheets = [];
+function openSheet(id) { closeSheets(); sheets.push(id); $(id).classList.add('on'); $('veil').classList.add('on'); }
+function closeSheets() { while (sheets.length) $(sheets.pop()).classList.remove('on'); $('veil').classList.remove('on'); }
+$('veil').onclick = closeSheets;
+window.goBack = () => { if (sheets.length) { closeSheets(); return true; } return false; };
+
+window.openMatch = function (id) {
+  const m = byId(id);
+  if (!m) return;
+  const s = t(m.start);
+  $('m-t').textContent = m.title;
+  const opts = (m.watch || []).slice().sort((a, b) => (b.free === true) - (a.free === true) || (a.rank || 9) - (b.rank || 9)).map((w) => {
+    const p = plat(w.p), url = w.url || p.url;
+    const tag = w.free === true ? '<span class="b free">Free</span>' : w.free === false ? '<span class="b paid">Paid</span>' : '<span class="b">Not confirmed</span>';
+    return `<div class="opt"><div class="t"><span class="n">${esc(p.name)}</span> ${tag}
+        <small>${esc(w.note || (p.tv ? 'TV channel' : ''))}</small></div>
+        ${url ? `<button class="btn small" data-u="${esc(url)}">Open</button>` : '<span class="b">On TV</span>'}</div>`;
+  }).join('');
+  $('m-b').innerHTML = `
+    <div class="note" style="margin-top:0">${esc(m.series || '')}${m.venue ? ' · ' + esc(m.venue) : ''}</div>
+    <div class="note">${esc(dayLabel(s))}, ${m.timeTBA ? 'time to be announced' : esc(clock(s)) + ' Pakistan time'}</div>
+    <div class="badges">${badges(m)}</div>
+    <div class="day" style="margin-top:18px">Where to watch (official only)</div>
+    ${opts || '<div class="note">The official platforms haven\'t announced this one yet. Claude checks every day and it will show up here.</div>'}
+    ${m.note ? `<div class="note" style="margin-top:12px">${esc(m.note)}</div>` : ''}
+    <div class="row" style="margin-top:18px">
+      <button class="btn ghost" id="m-f">${follow.has(m.id) ? '🔔 Reminder on' : '🔕 Remind me'}</button>
+    </div>
+    <div class="note">Checked ${esc(ago(data.updated))}. Free or paid can change. The platform's own app has the final word.</div>`;
+  $('m-b').querySelectorAll('[data-u]').forEach((b) => (b.onclick = () => P.open(b.dataset.u)));
+  $('m-f').onclick = () => toggleFollow(m.id);
+  openSheet('sh-m');
+};
+
+$('h-set').onclick = () => {
+  P.version().then((v) => ($('s-ver').textContent = 'You have ' + v));
+  $('s-lead').value = String(store.get('lead', 15));
+  $('s-notif').classList.toggle('hidden', !A || P.canNotify());
+  openSheet('sh-s');
+};
+$('s-upd').onclick = () => P.checkUpdates();
+$('s-lead').onchange = () => { store.set('lead', +$('s-lead').value); syncAlerts(); toast('Reminder time changed'); };
+$('s-notif').onclick = () => P.askNotify();
+$('h-ref').onclick = () => load(true);
+
+// Swipe left / right to change tab.
+(() => {
+  let x0 = null, y0 = 0, t0 = 0;
+  const area = $('list');
+  area.addEventListener('touchstart', (e) => { if (e.touches.length !== 1 || sheets.length) { x0 = null; return; } x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now(); }, { passive: true });
+  area.addEventListener('touchend', (e) => {
+    if (x0 == null) return;
+    const c = e.changedTouches[0], dx = c.clientX - x0, dy = c.clientY - y0; x0 = null;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5 || Date.now() - t0 > 800) return;
+    const keys = TABS.map((x) => x[0]), i = keys.indexOf(tab) + (dx < 0 ? 1 : -1);
+    if (i < 0 || i >= keys.length) return;
+    tab = keys[i]; render();
+    area.classList.remove('slL', 'slR'); void area.offsetWidth; area.classList.add(dx < 0 ? 'slL' : 'slR'); area.scrollTop = 0;
+  }, { passive: true });
+})();
+
+// Keep countdowns and "live" labels fresh; re-check the list every 30 minutes.
+setInterval(() => { if (!sheets.length) render(); }, 60000);
+setInterval(() => load(false), 30 * 60000);
+let lastLoad = 0;
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - lastLoad > 10 * 60000) load(false); });
+
+render();
+load(false);
+</script>
+</body>
+</html>

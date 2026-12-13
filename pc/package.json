@@ -1,0 +1,69 @@
+{
+  "name": "cricket-hub-pc",
+  "productName": "Cricket Hub",
+  "version": "1.0.0",
+  "description": "Cricket Hub for Windows: matches and where to watch them free, officially",
+  "main": "src/main.js",
+  "author": "Muhammad Usama",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --publish never"
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9"
+  },
+  "devDependencies": {
+    "electron": "^31.7.7",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.usama.crickethub.pc",
+    "productName": "Cricket Hub",
+    "copyright": "Personal use",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "buildResources": "resources",
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "resources/icon.png",
+      "artifactName": "CricketHub-Setup.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Cricket Hub"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "muhammadusamaamini-ux",
+        "repo": "Cricket-Hub"
+      }
+    ],
+    "releaseInfo": {
+      "releaseNotesFile": "resources/release-notes.md"
+    },
+    "extraResources": [
+      {
+        "from": "resources/icon.png",
+        "to": "icon.png"
+      }
+    ]
+  }
+}
