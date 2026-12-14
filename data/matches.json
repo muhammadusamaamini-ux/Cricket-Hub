@@ -1,16 +1,737 @@
 {
-  "updated": "2026-12-13T15:40:00+05:00",
+  "updated": "2026-12-14T09:30:00+05:00",
   "note": "",
   "platforms": {
-    "tamasha": { "name": "Tamasha", "url": "https://tamashaweb.com" },
-    "myco": { "name": "Myco", "url": "https://myco.io" },
-    "tapmad": { "name": "Tapmad", "url": "https://www.tapmad.com" },
-    "aryzap": { "name": "ARY Zap", "url": "https://www.aryzap.com" },
-    "ptvsports": { "name": "PTV Sports", "tv": true },
-    "geosuper": { "name": "Geo Super", "tv": true },
-    "asports": { "name": "A Sports", "tv": true }
+    "tamasha": {
+      "name": "Tamasha",
+      "url": "https://tamashaweb.com"
+    },
+    "myco": {
+      "name": "Myco",
+      "url": "https://myco.io"
+    },
+    "tapmad": {
+      "name": "Tapmad",
+      "url": "https://www.tapmad.com"
+    },
+    "aryzap": {
+      "name": "ARY Zap",
+      "url": "https://www.aryzap.com"
+    },
+    "ptvsports": {
+      "name": "PTV Sports",
+      "tv": true
+    },
+    "geosuper": {
+      "name": "Geo Super",
+      "tv": true
+    },
+    "asports": {
+      "name": "A Sports",
+      "tv": true
+    }
   },
   "matches": [
+    {
+      "id": "bbl-2026-27-m02",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 2: Brisbane Heat vs Sydney Sixers",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-15T13:15:00+05:00",
+      "venue": "Brisbane",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "wi-w-pak-w-2026-odi1",
+      "series": "Pakistan Women tour of West Indies 2026",
+      "title": "West Indies Women vs Pakistan Women, 1st ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2026-12-15T23:00:00+05:00",
+      "venue": "Windsor Park, Roseau, Dominica",
+      "watch": [],
+      "note": "Day/night match (2pm in Dominica). No official Pakistan broadcaster confirmed yet."
+    },
+    {
+      "id": "bbl-2026-27-m03",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 3: Sydney Thunder vs Adelaide Strikers",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-16T13:15:00+05:00",
+      "venue": "Canberra",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "ind-sl-2026-odi2",
+      "series": "Sri Lanka tour of India 2026-27",
+      "title": "India vs Sri Lanka, 2nd ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2026-12-16T13:30:00+05:00",
+      "venue": "M Chinnaswamy Stadium, Bengaluru",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "tapmad has this series in Pakistan. Free or paid not confirmed."
+        }
+      ]
+    },
+    {
+      "id": "ilt20-2026-q1",
+      "series": "ILT20 2026-27",
+      "title": "ILT20 Qualifier 1",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-16T19:30:00+05:00",
+      "venue": "Zayed Cricket Stadium, Abu Dhabi",
+      "watch": [
+        {
+          "p": "ptvsports",
+          "free": null,
+          "note": "On TV in Pakistan"
+        },
+        {
+          "p": "geosuper",
+          "free": null,
+          "note": "On TV in Pakistan"
+        }
+      ]
+    },
+    {
+      "id": "aus-nz-2026-test2",
+      "series": "New Zealand tour of Australia 2026-27",
+      "title": "Australia vs New Zealand, 2nd Test",
+      "format": "test",
+      "kind": "match",
+      "start": "2026-12-17T05:30:00+05:00",
+      "end": "2026-12-21T12:30:00+05:00",
+      "venue": "Adelaide Oval",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "tapmad is showing this series in Pakistan. Free or paid not confirmed."
+        }
+      ]
+    },
+    {
+      "id": "sa-eng-2026-test1",
+      "series": "England tour of South Africa 2026-27",
+      "title": "South Africa vs England, 1st Test",
+      "format": "test",
+      "kind": "match",
+      "start": "2026-12-17T13:00:00+05:00",
+      "end": "2026-12-21T20:00:00+05:00",
+      "venue": "Wanderers, Johannesburg",
+      "watch": [],
+      "note": "No official Pakistan broadcaster confirmed yet."
+    },
+    {
+      "id": "bbl-2026-27-m04",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 4: Hobart Hurricanes vs Brisbane Heat",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-17T13:15:00+05:00",
+      "venue": "Hobart",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "ilt20-2026-elim",
+      "series": "ILT20 2026-27",
+      "title": "ILT20 Eliminator",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-17T19:30:00+05:00",
+      "venue": "Dubai International Stadium",
+      "watch": [
+        {
+          "p": "ptvsports",
+          "free": null,
+          "note": "On TV in Pakistan"
+        },
+        {
+          "p": "geosuper",
+          "free": null,
+          "note": "On TV in Pakistan"
+        }
+      ]
+    },
+    {
+      "id": "wi-w-pak-w-2026-odi2",
+      "series": "Pakistan Women tour of West Indies 2026",
+      "title": "West Indies Women vs Pakistan Women, 2nd ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2026-12-17T23:00:00+05:00",
+      "venue": "Windsor Park, Roseau, Dominica",
+      "watch": [],
+      "note": "Day/night match (2pm in Dominica). No official Pakistan broadcaster confirmed yet. Start time not yet confirmed; Claude re-checks."
+    },
+    {
+      "id": "bbl-2026-27-m05",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 5: Melbourne Stars vs Adelaide Strikers",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-18T13:15:00+05:00",
+      "venue": "MCG, Melbourne",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "ilt20-2026-q2",
+      "series": "ILT20 2026-27",
+      "title": "ILT20 Qualifier 2",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-18T19:30:00+05:00",
+      "venue": "Sharjah Cricket Stadium",
+      "watch": [
+        {
+          "p": "ptvsports",
+          "free": null,
+          "note": "On TV in Pakistan"
+        },
+        {
+          "p": "geosuper",
+          "free": null,
+          "note": "On TV in Pakistan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m06",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 6: Sydney Thunder vs Sydney Sixers",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-19T13:15:00+05:00",
+      "venue": "Sydney",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "ind-sl-2026-odi3",
+      "series": "Sri Lanka tour of India 2026-27",
+      "title": "India vs Sri Lanka, 3rd ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2026-12-19T13:30:00+05:00",
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "tapmad has this series in Pakistan. Free or paid not confirmed."
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m07",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 7: Perth Scorchers vs Hobart Hurricanes",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-20T13:15:00+05:00",
+      "venue": "Perth",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "ilt20-2026-final",
+      "series": "ILT20 2026-27",
+      "title": "ILT20 Final",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-20T19:30:00+05:00",
+      "venue": "Dubai International Stadium",
+      "watch": [
+        {
+          "p": "ptvsports",
+          "free": null,
+          "note": "On TV in Pakistan"
+        },
+        {
+          "p": "geosuper",
+          "free": null,
+          "note": "On TV in Pakistan"
+        }
+      ]
+    },
+    {
+      "id": "wi-w-pak-w-2026-odi3",
+      "series": "Pakistan Women tour of West Indies 2026",
+      "title": "West Indies Women vs Pakistan Women, 3rd ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2026-12-20T23:00:00+05:00",
+      "venue": "Windsor Park, Roseau, Dominica",
+      "watch": [],
+      "note": "Day/night match (2pm in Dominica). No official Pakistan broadcaster confirmed yet. Start time not yet confirmed; Claude re-checks."
+    },
+    {
+      "id": "bbl-2026-27-m08",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 8: Melbourne Stars vs Brisbane Heat",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-21T13:15:00+05:00",
+      "venue": "Junction Oval, Melbourne",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m09",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 9: Sydney Sixers vs Melbourne Renegades",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-22T13:15:00+05:00",
+      "venue": "Sydney",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "ind-sl-2026-t20i1",
+      "series": "Sri Lanka tour of India 2026-27",
+      "title": "India vs Sri Lanka, 1st T20I",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-22T18:30:00+05:00",
+      "venue": "Niranjan Shah Stadium, Rajkot",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "tapmad has this series in Pakistan. Free or paid not confirmed."
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m10",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 10: Adelaide Strikers vs Sydney Thunder",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-23T13:15:00+05:00",
+      "venue": "Adelaide",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m11",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 11: Melbourne Renegades vs Hobart Hurricanes",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-24T13:15:00+05:00",
+      "venue": "Junction Oval, Melbourne",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "ind-sl-2026-t20i2",
+      "series": "Sri Lanka tour of India 2026-27",
+      "title": "India vs Sri Lanka, 2nd T20I",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-24T18:30:00+05:00",
+      "venue": "Barabati Stadium, Cuttack",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "tapmad has this series in Pakistan. Free or paid not confirmed."
+        }
+      ]
+    },
+    {
+      "id": "aus-nz-2026-test3",
+      "series": "New Zealand tour of Australia 2026-27",
+      "title": "Australia vs New Zealand, 3rd Test (Boxing Day)",
+      "format": "test",
+      "kind": "match",
+      "start": "2026-12-26T04:30:00+05:00",
+      "end": "2026-12-30T11:30:00+05:00",
+      "venue": "MCG, Melbourne",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "tapmad is showing this series in Pakistan. Free or paid not confirmed."
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m12",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 12: Sydney Sixers vs Brisbane Heat",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-26T12:05:00+05:00",
+      "venue": "Sydney",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "sa-eng-2026-test2",
+      "series": "England tour of South Africa 2026-27",
+      "title": "South Africa vs England, 2nd Test (Boxing Day)",
+      "format": "test",
+      "kind": "match",
+      "start": "2026-12-26T13:00:00+05:00",
+      "end": "2026-12-30T20:00:00+05:00",
+      "venue": "SuperSport Park, Centurion",
+      "watch": [],
+      "note": "No official Pakistan broadcaster confirmed yet."
+    },
+    {
+      "id": "bbl-2026-27-m13",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 13: Perth Scorchers vs Melbourne Stars",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-26T15:15:00+05:00",
+      "venue": "Perth",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m14",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 14: Sydney Thunder vs Melbourne Renegades",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-27T13:15:00+05:00",
+      "venue": "Sydney",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "ind-sl-2026-t20i3",
+      "series": "Sri Lanka tour of India 2026-27",
+      "title": "India vs Sri Lanka, 3rd T20I",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-27T18:30:00+05:00",
+      "venue": "MCA Stadium, Pune",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "tapmad has this series in Pakistan. Free or paid not confirmed."
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m15",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 15: Brisbane Heat vs Adelaide Strikers",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-28T13:15:00+05:00",
+      "venue": "Brisbane",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m16",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 16: Hobart Hurricanes vs Melbourne Stars",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-29T13:15:00+05:00",
+      "venue": "Hobart",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m17",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 17: Perth Scorchers vs Sydney Thunder",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-30T13:15:00+05:00",
+      "venue": "Perth",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m18",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 18: Adelaide Strikers vs Melbourne Stars",
+      "format": "t20",
+      "kind": "match",
+      "start": "2026-12-31T13:15:00+05:00",
+      "venue": "Adelaide",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m19",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 19: Melbourne Renegades vs Sydney Sixers",
+      "format": "t20",
+      "kind": "match",
+      "start": "2027-01-01T10:00:00+05:00",
+      "venue": "MCG, Melbourne",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m20",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 20: Brisbane Heat vs Hobart Hurricanes",
+      "format": "t20",
+      "kind": "match",
+      "start": "2027-01-01T13:15:00+05:00",
+      "venue": "Brisbane",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m21",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 21: Sydney Thunder vs Perth Scorchers",
+      "format": "t20",
+      "kind": "match",
+      "start": "2027-01-02T13:15:00+05:00",
+      "venue": "Sydney",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m22",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 22: Sydney Sixers vs Adelaide Strikers",
+      "format": "t20",
+      "kind": "match",
+      "start": "2027-01-03T13:15:00+05:00",
+      "venue": "Canberra",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "sa-eng-2027-test3",
+      "series": "England tour of South Africa 2026-27",
+      "title": "South Africa vs England, 3rd Test",
+      "format": "test",
+      "kind": "match",
+      "start": "2027-01-03T13:30:00+05:00",
+      "end": "2027-01-07T20:30:00+05:00",
+      "venue": "Newlands, Cape Town",
+      "watch": [],
+      "note": "No official Pakistan broadcaster confirmed yet."
+    },
+    {
+      "id": "aus-nz-2027-test4",
+      "series": "New Zealand tour of Australia 2026-27",
+      "title": "Australia vs New Zealand, 4th Test",
+      "format": "test",
+      "kind": "match",
+      "start": "2027-01-04T04:30:00+05:00",
+      "end": "2027-01-08T11:30:00+05:00",
+      "venue": "SCG, Sydney",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "tapmad is showing this series in Pakistan. Free or paid not confirmed."
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m23",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 23: Melbourne Stars vs Melbourne Renegades",
+      "format": "t20",
+      "kind": "match",
+      "start": "2027-01-04T12:05:00+05:00",
+      "venue": "MCG, Melbourne",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m24",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 24: Perth Scorchers vs Brisbane Heat",
+      "format": "t20",
+      "kind": "match",
+      "start": "2027-01-04T15:15:00+05:00",
+      "venue": "Perth",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m25",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 25: Hobart Hurricanes vs Sydney Thunder",
+      "format": "t20",
+      "kind": "match",
+      "start": "2027-01-05T13:15:00+05:00",
+      "venue": "Hobart",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
     {
       "id": "pak-ire-2027-odi1",
       "series": "Ireland tour of Pakistan 2027",
@@ -20,8 +741,17 @@
       "start": "2027-01-20T10:30:00+05:00",
       "venue": "Gaddafi Stadium, Lahore",
       "watch": [
-        { "p": "tamasha", "free": null, "rank": 1, "note": "Streaming rights for Pakistan's 2026-27 home season. Free or paid not confirmed yet." },
-        { "p": "ptvsports", "free": true, "note": "TV rights for Pakistan's home internationals. Free on regular TV." }
+        {
+          "p": "tamasha",
+          "free": null,
+          "rank": 1,
+          "note": "Streaming rights for Pakistan's 2026-27 home season. Free or paid not confirmed yet."
+        },
+        {
+          "p": "ptvsports",
+          "free": true,
+          "note": "TV rights for Pakistan's home internationals. Free on regular TV."
+        }
       ],
       "note": "Start time may change; Claude re-checks closer to the match."
     },
@@ -34,8 +764,17 @@
       "start": "2027-01-22T10:30:00+05:00",
       "venue": "Gaddafi Stadium, Lahore",
       "watch": [
-        { "p": "tamasha", "free": null, "rank": 1, "note": "Streaming rights for Pakistan's 2026-27 home season. Free or paid not confirmed yet." },
-        { "p": "ptvsports", "free": true, "note": "TV rights for Pakistan's home internationals. Free on regular TV." }
+        {
+          "p": "tamasha",
+          "free": null,
+          "rank": 1,
+          "note": "Streaming rights for Pakistan's 2026-27 home season. Free or paid not confirmed yet."
+        },
+        {
+          "p": "ptvsports",
+          "free": true,
+          "note": "TV rights for Pakistan's home internationals. Free on regular TV."
+        }
       ],
       "note": "Start time may change; Claude re-checks closer to the match."
     },
@@ -48,8 +787,17 @@
       "start": "2027-01-24T10:30:00+05:00",
       "venue": "Gaddafi Stadium, Lahore",
       "watch": [
-        { "p": "tamasha", "free": null, "rank": 1, "note": "Streaming rights for Pakistan's 2026-27 home season. Free or paid not confirmed yet." },
-        { "p": "ptvsports", "free": true, "note": "TV rights for Pakistan's home internationals. Free on regular TV." }
+        {
+          "p": "tamasha",
+          "free": null,
+          "rank": 1,
+          "note": "Streaming rights for Pakistan's 2026-27 home season. Free or paid not confirmed yet."
+        },
+        {
+          "p": "ptvsports",
+          "free": true,
+          "note": "TV rights for Pakistan's home internationals. Free on regular TV."
+        }
       ],
       "note": "Start time may change; Claude re-checks closer to the match."
     },
@@ -68,24 +816,138 @@
   ],
   "series": [
     {
+      "id": "bbl-2026-27",
+      "name": "Big Bash League 2026-27",
+      "dates": "12 December 2026 to 26 January 2027",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true
+        }
+      ],
+      "note": "tapmad streams every match in Pakistan: free with ads in SD, HD with a paid plan."
+    },
+    {
+      "id": "aus-nz-2026-27",
+      "name": "New Zealand tour of Australia (4 Tests)",
+      "dates": "9 December 2026 to 8 January 2027",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null
+        }
+      ]
+    },
+    {
+      "id": "ind-sl-2026-27",
+      "name": "Sri Lanka tour of India (3 ODIs, 3 T20Is)",
+      "dates": "13 to 27 December 2026",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null
+        }
+      ]
+    },
+    {
+      "id": "sa-eng-2026-27",
+      "name": "England tour of South Africa (3 Tests, 3 ODIs)",
+      "dates": "17 December 2026 to 15 January 2027",
+      "watch": [],
+      "note": "Pakistan broadcaster not confirmed yet."
+    },
+    {
+      "id": "ilt20-2026-27",
+      "name": "ILT20 2026-27",
+      "dates": "21 November to 20 December 2026",
+      "watch": [
+        {
+          "p": "ptvsports",
+          "free": null
+        },
+        {
+          "p": "geosuper",
+          "free": null
+        }
+      ],
+      "note": "On TV in Pakistan on PTV Sports and Geo Super."
+    },
+    {
+      "id": "wi-w-pak-w-2026",
+      "name": "Pakistan Women tour of West Indies",
+      "dates": "8 to 20 December 2026",
+      "watch": [],
+      "note": "Pakistan broadcaster not confirmed yet."
+    },
+    {
+      "id": "sa20-2027",
+      "name": "SA20 Season 5",
+      "dates": "17 January to 21 February 2027",
+      "watch": [],
+      "note": "Opener: Sunrisers Eastern Cape vs Pretoria Capitals. Pakistan broadcaster not confirmed yet."
+    },
+    {
       "id": "pak-home-2026-27",
       "name": "Pakistan home season 2026-27",
       "dates": "October 2026 to March 2027",
-      "watch": [ { "p": "tamasha", "free": null }, { "p": "ptvsports", "free": true } ],
+      "watch": [
+        {
+          "p": "tamasha",
+          "free": null
+        },
+        {
+          "p": "ptvsports",
+          "free": true
+        }
+      ],
       "note": "Tamasha has the streaming rights and PTV the TV rights for Pakistan's home internationals this season."
     },
     {
       "id": "pcb-domestic-2026-27",
       "name": "PCB domestic season 2026-27 (men's and women's)",
       "dates": "2026-27 season",
-      "watch": [ { "p": "tapmad", "free": null }, { "p": "tamasha", "free": null } ],
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null
+        },
+        {
+          "p": "tamasha",
+          "free": null
+        }
+      ],
       "note": "Tapmad holds the streaming rights, with Tamasha as its partner."
     },
     {
       "id": "icc-events-2027",
       "name": "ICC events (until 2027)",
       "dates": "All ICC tournaments",
-      "watch": [ { "p": "myco", "free": null }, { "p": "tamasha", "free": null }, { "p": "tapmad", "free": null }, { "p": "aryzap", "free": null }, { "p": "ptvsports", "free": true }, { "p": "geosuper", "free": true } ],
+      "watch": [
+        {
+          "p": "myco",
+          "free": null
+        },
+        {
+          "p": "tamasha",
+          "free": null
+        },
+        {
+          "p": "tapmad",
+          "free": null
+        },
+        {
+          "p": "aryzap",
+          "free": null
+        },
+        {
+          "p": "ptvsports",
+          "free": true
+        },
+        {
+          "p": "geosuper",
+          "free": true
+        }
+      ],
       "note": "Myco is the main digital rights holder in Pakistan; PTV and Geo Super show them on TV."
     },
     {
