@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:30:00+05:00",
+  "updated": "2026-12-15T08:45:16+05:00",
   "note": "",
   "platforms": {
     "tamasha": {
@@ -57,8 +57,15 @@
       "kind": "match",
       "start": "2026-12-15T23:00:00+05:00",
       "venue": "Windsor Park, Roseau, Dominica",
-      "watch": [],
-      "note": "Day/night match (2pm in Dominica). No official Pakistan broadcaster confirmed yet."
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "Reported as the Pakistan streamer for this tour's T20Is. ODIs and free/paid not confirmed."
+        }
+      ],
+      "note": "Day/night match (2pm in Dominica)."
     },
     {
       "id": "bbl-2026-27-m03",
@@ -97,7 +104,7 @@
     {
       "id": "ilt20-2026-q1",
       "series": "ILT20 2026-27",
-      "title": "ILT20 Qualifier 1",
+      "title": "ILT20 Qualifier 1: Gulf Giants vs Abu Dhabi Knight Riders",
       "format": "t20",
       "kind": "match",
       "start": "2026-12-16T19:30:00+05:00",
@@ -165,7 +172,7 @@
     {
       "id": "ilt20-2026-elim",
       "series": "ILT20 2026-27",
-      "title": "ILT20 Eliminator",
+      "title": "ILT20 Eliminator: MI Emirates vs Dubai Capitals",
       "format": "t20",
       "kind": "match",
       "start": "2026-12-17T19:30:00+05:00",
@@ -191,8 +198,15 @@
       "kind": "match",
       "start": "2026-12-17T23:00:00+05:00",
       "venue": "Windsor Park, Roseau, Dominica",
-      "watch": [],
-      "note": "Day/night match (2pm in Dominica). No official Pakistan broadcaster confirmed yet. Start time not yet confirmed; Claude re-checks."
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "Reported as the Pakistan streamer for this tour's T20Is. ODIs and free/paid not confirmed."
+        }
+      ],
+      "note": "Day/night match (2pm in Dominica)."
     },
     {
       "id": "bbl-2026-27-m05",
@@ -312,8 +326,15 @@
       "kind": "match",
       "start": "2026-12-20T23:00:00+05:00",
       "venue": "Windsor Park, Roseau, Dominica",
-      "watch": [],
-      "note": "Day/night match (2pm in Dominica). No official Pakistan broadcaster confirmed yet. Start time not yet confirmed; Claude re-checks."
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "Reported as the Pakistan streamer for this tour's T20Is. ODIs and free/paid not confirmed."
+        }
+      ],
+      "note": "Day/night match (2pm in Dominica)."
     },
     {
       "id": "bbl-2026-27-m08",
@@ -664,6 +685,17 @@
       "note": "No official Pakistan broadcaster confirmed yet."
     },
     {
+      "id": "ind-zim-2027-odi1",
+      "series": "Zimbabwe tour of India 2027",
+      "title": "India vs Zimbabwe, 1st ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2027-01-03T13:30:00+05:00",
+      "venue": "Eden Gardens, Kolkata",
+      "watch": [],
+      "note": "No official Pakistan broadcaster confirmed yet."
+    },
+    {
       "id": "aus-nz-2027-test4",
       "series": "New Zealand tour of Australia 2026-27",
       "title": "Australia vs New Zealand, 4th Test",
@@ -731,6 +763,79 @@
           "note": "Free with ads (SD); HD needs a tapmad plan"
         }
       ]
+    },
+    {
+      "id": "bbl-2026-27-m26",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 26: Adelaide Strikers vs Melbourne Renegades",
+      "format": "t20",
+      "kind": "match",
+      "start": "2027-01-06T13:15:00+05:00",
+      "venue": "Adelaide",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "ind-zim-2027-odi2",
+      "series": "Zimbabwe tour of India 2027",
+      "title": "India vs Zimbabwe, 2nd ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2027-01-06T13:30:00+05:00",
+      "venue": "Rajiv Gandhi International Stadium, Hyderabad",
+      "watch": [],
+      "note": "No official Pakistan broadcaster confirmed yet."
+    },
+    {
+      "id": "bbl-2026-27-m27",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 27: Melbourne Stars vs Sydney Sixers",
+      "format": "t20",
+      "kind": "match",
+      "start": "2027-01-07T13:15:00+05:00",
+      "venue": "MCG, Melbourne",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "bbl-2026-27-m28",
+      "series": "Big Bash League 2026-27",
+      "title": "BBL, Match 28: Brisbane Heat vs Perth Scorchers",
+      "format": "t20",
+      "kind": "match",
+      "start": "2027-01-08T13:15:00+05:00",
+      "venue": "Brisbane",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": true,
+          "rank": 1,
+          "note": "Free with ads (SD); HD needs a tapmad plan"
+        }
+      ]
+    },
+    {
+      "id": "ind-zim-2027-odi3",
+      "series": "Zimbabwe tour of India 2027",
+      "title": "India vs Zimbabwe, 3rd ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2027-01-09T13:30:00+05:00",
+      "venue": "Wankhede Stadium, Mumbai",
+      "watch": [],
+      "note": "No official Pakistan broadcaster confirmed yet."
     },
     {
       "id": "pak-ire-2027-odi1",
@@ -876,8 +981,27 @@
       "id": "wi-w-pak-w-2026",
       "name": "Pakistan Women tour of West Indies",
       "dates": "8 to 20 December 2026",
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null
+        }
+      ],
+      "note": "tapmad was reported as the Pakistan streamer for the T20Is. ODIs not confirmed."
+    },
+    {
+      "id": "ind-zim-2027",
+      "name": "Zimbabwe tour of India (3 ODIs)",
+      "dates": "3 to 9 January 2027",
       "watch": [],
       "note": "Pakistan broadcaster not confirmed yet."
+    },
+    {
+      "id": "pak-tri-2026",
+      "name": "Pakistan, Shaheens and U19 tri-series",
+      "dates": "Planned for December 2026 (dates not announced)",
+      "watch": [],
+      "note": "Announced by the PCB chairman on 20 November. Peshawar is the preferred venue. Fixtures and broadcaster not announced yet."
     },
     {
       "id": "sa20-2027",
@@ -955,7 +1079,7 @@
       "name": "HBL PSL 12",
       "dates": "18 March to 2 May 2027",
       "watch": [],
-      "note": "Streaming and TV partners not announced yet. Last season (PSL 11) was on Tapmad, Tamasha and Myco, and on PTV Sports, A Sports, Geo Super and Ten Sports on TV."
+      "note": "Player auction on 23 January 2027. Streaming and TV partners not announced yet. Last season (PSL 11) was on Tapmad, Tamasha and Myco, and on PTV Sports, A Sports, Geo Super and Ten Sports on TV."
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-14T09:30:00+05:00",
+  "updated": "2026-12-15T08:45:16+05:00",
   "asOf": {
     "teams_test": "1 Dec 2026",
-    "batting_test": "13 Dec 2026 (top 5 from the ICC site)",
-    "batting_odi": "13 Dec 2026 (top 5 from the ICC site)",
-    "batting_t20i": "13 Dec 2026 (top 5 from the ICC site)",
-    "bowling_test": "13 Dec 2026 (top 5 from the ICC site)",
-    "bowling_odi": "13 Dec 2026 (top 5 from the ICC site)",
-    "bowling_t20i": "13 Dec 2026 (top 5 from the ICC site)",
-    "allround_test": "13 Dec 2026 (top 5 from the ICC site)",
-    "allround_odi": "13 Dec 2026 (top 5 from the ICC site)",
-    "allround_t20i": "13 Dec 2026 (top 5 from the ICC site)",
-    "teams_odi": "1 Nov 2026",
-    "teams_t20i": "15 Nov 2026"
+    "batting_test": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
+    "batting_odi": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
+    "batting_t20i": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
+    "bowling_test": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
+    "bowling_odi": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
+    "bowling_t20i": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
+    "allround_test": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
+    "allround_odi": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
+    "allround_t20i": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
+    "teams_odi": "7 Dec 2026 (top 10); 1 Nov 2026 (11-20)",
+    "teams_t20i": "7 Dec 2026 (top 10); 15 Nov 2026 (11-20)"
   },
   "teams": {
     "test": [
@@ -91,43 +91,43 @@
       {
         "pos": 1,
         "name": "India",
-        "matches": 36,
-        "points": 4112,
-        "rating": 115
+        "matches": 40,
+        "points": 4653,
+        "rating": 116
       },
       {
         "pos": 2,
         "name": "New Zealand",
-        "matches": 35,
-        "points": 3809,
-        "rating": 109
+        "matches": 39,
+        "points": 4172,
+        "rating": 107
       },
       {
         "pos": 3,
         "name": "South Africa",
-        "matches": 34,
-        "points": 3547,
-        "rating": 104
+        "matches": 37,
+        "points": 3937,
+        "rating": 106
       },
       {
         "pos": 4,
         "name": "Pakistan",
-        "matches": 36,
-        "points": 3693,
-        "rating": 103
+        "matches": 37,
+        "points": 3838,
+        "rating": 104
       },
       {
         "pos": 5,
         "name": "Australia",
-        "matches": 35,
-        "points": 3568,
-        "rating": 102
+        "matches": 38,
+        "points": 3796,
+        "rating": 100
       },
       {
         "pos": 6,
-        "name": "Sri Lanka",
-        "matches": 43,
-        "points": 4091,
+        "name": "England",
+        "matches": 41,
+        "points": 3886,
         "rating": 95
       },
       {
@@ -139,23 +139,23 @@
       },
       {
         "pos": 8,
-        "name": "England",
-        "matches": 38,
-        "points": 3530,
-        "rating": 93
+        "name": "Sri Lanka",
+        "matches": 44,
+        "points": 4144,
+        "rating": 94
       },
       {
         "pos": 9,
-        "name": "Bangladesh",
-        "matches": 41,
-        "points": 3304,
-        "rating": 81
-      },
-      {
-        "pos": 10,
         "name": "West Indies",
         "matches": 37,
         "points": 2924,
+        "rating": 79
+      },
+      {
+        "pos": 10,
+        "name": "Bangladesh",
+        "matches": 44,
+        "points": 3469,
         "rating": 79
       },
       {
@@ -233,8 +233,8 @@
       {
         "pos": 1,
         "name": "England",
-        "matches": 41,
-        "points": 11021,
+        "matches": 46,
+        "points": 12369,
         "rating": 269
       },
       {
@@ -247,8 +247,8 @@
       {
         "pos": 3,
         "name": "Australia",
-        "matches": 38,
-        "points": 9868,
+        "matches": 43,
+        "points": 11161,
         "rating": 260
       },
       {
@@ -270,7 +270,7 @@
         "name": "Pakistan",
         "matches": 62,
         "points": 14883,
-        "rating": 241
+        "rating": 240
       },
       {
         "pos": 7,
@@ -403,6 +403,36 @@
         "name": "Steve Smith",
         "country": "Australia",
         "rating": 790
+      },
+      {
+        "pos": 6,
+        "name": "Rishabh Pant",
+        "country": "India",
+        "rating": 735
+      },
+      {
+        "pos": 7,
+        "name": "Rachin Ravindra",
+        "country": "New Zealand",
+        "rating": 729
+      },
+      {
+        "pos": 8,
+        "name": "Daryl Mitchell",
+        "country": "New Zealand",
+        "rating": 720
+      },
+      {
+        "pos": 9,
+        "name": "Shubman Gill",
+        "country": "India",
+        "rating": 716
+      },
+      {
+        "pos": 10,
+        "name": "Rahmat Shah",
+        "country": "Afghanistan",
+        "rating": 712
       }
     ],
     "odi": [
@@ -435,6 +465,36 @@
         "name": "Ibrahim Zadran",
         "country": "Afghanistan",
         "rating": 752
+      },
+      {
+        "pos": 6,
+        "name": "Rohit Sharma",
+        "country": "India",
+        "rating": 732
+      },
+      {
+        "pos": 7,
+        "name": "Shai Hope",
+        "country": "West Indies",
+        "rating": 710
+      },
+      {
+        "pos": 8,
+        "name": "Babar Azam",
+        "country": "Pakistan",
+        "rating": 661
+      },
+      {
+        "pos": 9,
+        "name": "Kusal Mendis",
+        "country": "Sri Lanka",
+        "rating": 649
+      },
+      {
+        "pos": 10,
+        "name": "Joe Root",
+        "country": "England",
+        "rating": 645
       }
     ],
     "t20i": [
@@ -467,6 +527,36 @@
         "name": "Dewald Brevis",
         "country": "South Africa",
         "rating": 789
+      },
+      {
+        "pos": 6,
+        "name": "Harry Brook",
+        "country": "England",
+        "rating": 783
+      },
+      {
+        "pos": 7,
+        "name": "Shreyas Iyer",
+        "country": "India",
+        "rating": 777
+      },
+      {
+        "pos": 8,
+        "name": "Shai Hope",
+        "country": "West Indies",
+        "rating": 759
+      },
+      {
+        "pos": 9,
+        "name": "Jos Buttler",
+        "country": "England",
+        "rating": 750
+      },
+      {
+        "pos": 10,
+        "name": "Phil Salt",
+        "country": "England",
+        "rating": 741
       }
     ]
   },
@@ -501,6 +591,36 @@
         "name": "Kagiso Rabada",
         "country": "South Africa",
         "rating": 843
+      },
+      {
+        "pos": 6,
+        "name": "Matt Henry",
+        "country": "New Zealand",
+        "rating": 832
+      },
+      {
+        "pos": 7,
+        "name": "Simon Harmer",
+        "country": "South Africa",
+        "rating": 828
+      },
+      {
+        "pos": 8,
+        "name": "Scott Boland",
+        "country": "Australia",
+        "rating": 821
+      },
+      {
+        "pos": 9,
+        "name": "Pat Cummins",
+        "country": "Australia",
+        "rating": 789
+      },
+      {
+        "pos": 10,
+        "name": "Josh Hazlewood",
+        "country": "Australia",
+        "rating": 785
       }
     ],
     "odi": [
@@ -533,6 +653,42 @@
         "name": "Mitchell Santner",
         "country": "New Zealand",
         "rating": 610
+      },
+      {
+        "pos": 5,
+        "name": "Azmatullah Omarzai",
+        "country": "Afghanistan",
+        "rating": 610
+      },
+      {
+        "pos": 7,
+        "name": "Bernard Scholtz",
+        "country": "Namibia",
+        "rating": 597
+      },
+      {
+        "pos": 8,
+        "name": "Maheesh Theekshana",
+        "country": "Sri Lanka",
+        "rating": 595
+      },
+      {
+        "pos": 9,
+        "name": "Matt Henry",
+        "country": "New Zealand",
+        "rating": 591
+      },
+      {
+        "pos": 9,
+        "name": "Jofra Archer",
+        "country": "England",
+        "rating": 591
+      },
+      {
+        "pos": 9,
+        "name": "Jayden Seales",
+        "country": "West Indies",
+        "rating": 591
       }
     ],
     "t20i": [
@@ -565,6 +721,36 @@
         "name": "Mitchell Santner",
         "country": "New Zealand",
         "rating": 676
+      },
+      {
+        "pos": 6,
+        "name": "Jamie Overton",
+        "country": "England",
+        "rating": 671
+      },
+      {
+        "pos": 7,
+        "name": "Liam Dawson",
+        "country": "England",
+        "rating": 664
+      },
+      {
+        "pos": 8,
+        "name": "Nasum Ahmed",
+        "country": "Bangladesh",
+        "rating": 661
+      },
+      {
+        "pos": 9,
+        "name": "Mahedi Hasan",
+        "country": "Bangladesh",
+        "rating": 654
+      },
+      {
+        "pos": 10,
+        "name": "Nathan Ellis",
+        "country": "Australia",
+        "rating": 642
       }
     ]
   },
@@ -599,6 +785,36 @@
         "name": "Simon Harmer",
         "country": "South Africa",
         "rating": 258
+      },
+      {
+        "pos": 6,
+        "name": "Mitchell Starc",
+        "country": "Australia",
+        "rating": 251
+      },
+      {
+        "pos": 7,
+        "name": "Washington Sundar",
+        "country": "India",
+        "rating": 238
+      },
+      {
+        "pos": 8,
+        "name": "Pat Cummins",
+        "country": "Australia",
+        "rating": 229
+      },
+      {
+        "pos": 8,
+        "name": "Justin Greaves",
+        "country": "West Indies",
+        "rating": 229
+      },
+      {
+        "pos": 10,
+        "name": "Kagiso Rabada",
+        "country": "South Africa",
+        "rating": 221
       }
     ],
     "odi": [
@@ -631,6 +847,42 @@
         "name": "Mehidy Hasan Miraz",
         "country": "Bangladesh",
         "rating": 244
+      },
+      {
+        "pos": 6,
+        "name": "Mitchell Santner",
+        "country": "New Zealand",
+        "rating": 241
+      },
+      {
+        "pos": 7,
+        "name": "Brandon McMullen",
+        "country": "Scotland",
+        "rating": 238
+      },
+      {
+        "pos": 8,
+        "name": "Michael Bracewell",
+        "country": "New Zealand",
+        "rating": 233
+      },
+      {
+        "pos": 9,
+        "name": "Axar Patel",
+        "country": "India",
+        "rating": 232
+      },
+      {
+        "pos": 10,
+        "name": "Curtis Campher",
+        "country": "Ireland",
+        "rating": 195
+      },
+      {
+        "pos": 10,
+        "name": "Gudakesh Motie",
+        "country": "West Indies",
+        "rating": 195
       }
     ],
     "t20i": [
@@ -663,6 +915,36 @@
         "name": "Dipendra Singh Airee",
         "country": "Nepal",
         "rating": 255
+      },
+      {
+        "pos": 6,
+        "name": "Sam Curran",
+        "country": "England",
+        "rating": 249
+      },
+      {
+        "pos": 7,
+        "name": "Will Jacks",
+        "country": "England",
+        "rating": 239
+      },
+      {
+        "pos": 8,
+        "name": "Gerhard Erasmus",
+        "country": "Namibia",
+        "rating": 213
+      },
+      {
+        "pos": 9,
+        "name": "Rashid Khan",
+        "country": "Afghanistan",
+        "rating": 201
+      },
+      {
+        "pos": 10,
+        "name": "Mitchell Santner",
+        "country": "New Zealand",
+        "rating": 200
       }
     ]
   }
