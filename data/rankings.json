@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T08:45:16+05:00",
+  "updated": "2026-12-16T08:44:32+05:00",
   "asOf": {
-    "teams_test": "1 Dec 2026",
+    "teams_test": "16 Dec 2026 (cricketsky.com)",
     "batting_test": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
     "batting_odi": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
     "batting_t20i": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
@@ -11,8 +11,8 @@
     "allround_test": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
     "allround_odi": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
     "allround_t20i": "13 Dec 2026 (top 5 from the ICC site, 6-10 from cricketsky.com)",
-    "teams_odi": "7 Dec 2026 (top 10); 1 Nov 2026 (11-20)",
-    "teams_t20i": "7 Dec 2026 (top 10); 15 Nov 2026 (11-20)"
+    "teams_odi": "16 Dec 2026 (cricketsky.com)",
+    "teams_t20i": "16 Dec 2026 (cricketsky.com)"
   },
   "teams": {
     "test": [
@@ -82,18 +82,18 @@
       {
         "pos": 10,
         "name": "Zimbabwe",
-        "matches": 13,
-        "points": 217,
-        "rating": 17
+        "matches": 16,
+        "points": 338,
+        "rating": 21
       }
     ],
     "odi": [
       {
         "pos": 1,
         "name": "India",
-        "matches": 40,
-        "points": 4653,
-        "rating": 116
+        "matches": 41,
+        "points": 4697,
+        "rating": 115
       },
       {
         "pos": 2,
@@ -125,23 +125,23 @@
       },
       {
         "pos": 6,
+        "name": "Sri Lanka",
+        "matches": 45,
+        "points": 4310,
+        "rating": 96
+      },
+      {
+        "pos": 7,
         "name": "England",
         "matches": 41,
         "points": 3886,
         "rating": 95
       },
       {
-        "pos": 7,
+        "pos": 8,
         "name": "Afghanistan",
         "matches": 31,
         "points": 2926,
-        "rating": 94
-      },
-      {
-        "pos": 8,
-        "name": "Sri Lanka",
-        "matches": 44,
-        "points": 4144,
         "rating": 94
       },
       {
@@ -182,9 +182,9 @@
       {
         "pos": 14,
         "name": "Netherlands",
-        "matches": 33,
-        "points": 1412,
-        "rating": 43
+        "matches": 34,
+        "points": 1482,
+        "rating": 44
       },
       {
         "pos": 15,
@@ -196,37 +196,37 @@
       {
         "pos": 16,
         "name": "Namibia",
-        "matches": 30,
-        "points": 1034,
+        "matches": 32,
+        "points": 1095,
         "rating": 34
       },
       {
         "pos": 17,
         "name": "Nepal",
-        "matches": 37,
-        "points": 1108,
-        "rating": 30
+        "matches": 40,
+        "points": 1311,
+        "rating": 33
       },
       {
         "pos": 18,
         "name": "Oman",
-        "matches": 30,
-        "points": 589,
-        "rating": 20
+        "matches": null,
+        "points": 550,
+        "rating": 17
       },
       {
         "pos": 19,
         "name": "United Arab Emirates",
-        "matches": 33,
-        "points": 594,
-        "rating": 18
+        "matches": null,
+        "points": 586,
+        "rating": 16
       },
       {
         "pos": 20,
         "name": "Canada",
-        "matches": 26,
-        "points": 307,
-        "rating": 12
+        "matches": null,
+        "points": 443,
+        "rating": 15
       }
     ],
     "t20i": [
@@ -261,9 +261,9 @@
       {
         "pos": 5,
         "name": "South Africa",
-        "matches": 53,
-        "points": 12881,
-        "rating": 243
+        "matches": 54,
+        "points": 13153,
+        "rating": 244
       },
       {
         "pos": 6,
@@ -282,8 +282,8 @@
       {
         "pos": 8,
         "name": "Bangladesh",
-        "matches": 55,
-        "points": 12220,
+        "matches": 56,
+        "points": 12413,
         "rating": 222
       },
       {

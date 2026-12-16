@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:45:16+05:00",
+  "updated": "2026-12-16T08:44:32+05:00",
   "note": "",
   "platforms": {
     "tamasha": {
@@ -834,6 +834,39 @@
       "kind": "match",
       "start": "2027-01-09T13:30:00+05:00",
       "venue": "Wankhede Stadium, Mumbai",
+      "watch": [],
+      "note": "No official Pakistan broadcaster confirmed yet."
+    },
+    {
+      "id": "sa-eng-2027-odi1",
+      "series": "England tour of South Africa 2026-27",
+      "title": "South Africa vs England, 1st ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2027-01-10T13:00:00+05:00",
+      "venue": "Boland Park, Paarl",
+      "watch": [],
+      "note": "No official Pakistan broadcaster confirmed yet."
+    },
+    {
+      "id": "sa-eng-2027-odi2",
+      "series": "England tour of South Africa 2026-27",
+      "title": "South Africa vs England, 2nd ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2027-01-13T16:30:00+05:00",
+      "venue": "Mangaung Oval, Bloemfontein",
+      "watch": [],
+      "note": "No official Pakistan broadcaster confirmed yet."
+    },
+    {
+      "id": "sa-eng-2027-odi3",
+      "series": "England tour of South Africa 2026-27",
+      "title": "South Africa vs England, 3rd ODI",
+      "format": "odi",
+      "kind": "match",
+      "start": "2027-01-15T13:00:00+05:00",
+      "venue": "Mangaung Oval, Bloemfontein",
       "watch": [],
       "note": "No official Pakistan broadcaster confirmed yet."
     },
