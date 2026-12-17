@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:44:32+05:00",
+  "updated": "2026-12-17T08:50:08+05:00",
   "note": "",
   "platforms": {
     "tamasha": {
@@ -28,6 +28,10 @@
     },
     "asports": {
       "name": "A Sports",
+      "tv": true
+    },
+    "tensports": {
+      "name": "Ten Sports",
       "tv": true
     }
   },
@@ -95,9 +99,9 @@
       "watch": [
         {
           "p": "tapmad",
-          "free": null,
+          "free": false,
           "rank": 1,
-          "note": "tapmad has this series in Pakistan. Free or paid not confirmed."
+          "note": "tapmad Premium plan needed"
         }
       ]
     },
@@ -111,7 +115,19 @@
       "venue": "Zayed Cricket Stadium, Abu Dhabi",
       "watch": [
         {
-          "p": "ptvsports",
+          "p": "tamasha",
+          "free": null,
+          "rank": 1,
+          "note": "Official streaming partner. Free or paid not confirmed."
+        },
+        {
+          "p": "myco",
+          "free": null,
+          "rank": 2,
+          "note": "Official streaming partner. Free or paid not confirmed."
+        },
+        {
+          "p": "tensports",
           "free": null,
           "note": "On TV in Pakistan"
         },
@@ -134,9 +150,9 @@
       "watch": [
         {
           "p": "tapmad",
-          "free": null,
+          "free": false,
           "rank": 1,
-          "note": "tapmad is showing this series in Pakistan. Free or paid not confirmed."
+          "note": "tapmad Premium plan needed"
         }
       ]
     },
@@ -149,8 +165,14 @@
       "start": "2026-12-17T13:00:00+05:00",
       "end": "2026-12-21T20:00:00+05:00",
       "venue": "Wanderers, Johannesburg",
-      "watch": [],
-      "note": "No official Pakistan broadcaster confirmed yet."
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": false,
+          "rank": 1,
+          "note": "tapmad Premium plan needed"
+        }
+      ]
     },
     {
       "id": "bbl-2026-27-m04",
@@ -179,7 +201,19 @@
       "venue": "Dubai International Stadium",
       "watch": [
         {
-          "p": "ptvsports",
+          "p": "tamasha",
+          "free": null,
+          "rank": 1,
+          "note": "Official streaming partner. Free or paid not confirmed."
+        },
+        {
+          "p": "myco",
+          "free": null,
+          "rank": 2,
+          "note": "Official streaming partner. Free or paid not confirmed."
+        },
+        {
+          "p": "tensports",
           "free": null,
           "note": "On TV in Pakistan"
         },
@@ -228,14 +262,26 @@
     {
       "id": "ilt20-2026-q2",
       "series": "ILT20 2026-27",
-      "title": "ILT20 Qualifier 2",
+      "title": "ILT20 Qualifier 2: Gulf Giants vs Eliminator winner",
       "format": "t20",
       "kind": "match",
       "start": "2026-12-18T19:30:00+05:00",
       "venue": "Sharjah Cricket Stadium",
       "watch": [
         {
-          "p": "ptvsports",
+          "p": "tamasha",
+          "free": null,
+          "rank": 1,
+          "note": "Official streaming partner. Free or paid not confirmed."
+        },
+        {
+          "p": "myco",
+          "free": null,
+          "rank": 2,
+          "note": "Official streaming partner. Free or paid not confirmed."
+        },
+        {
+          "p": "tensports",
           "free": null,
           "note": "On TV in Pakistan"
         },
@@ -274,9 +320,9 @@
       "watch": [
         {
           "p": "tapmad",
-          "free": null,
+          "free": false,
           "rank": 1,
-          "note": "tapmad has this series in Pakistan. Free or paid not confirmed."
+          "note": "tapmad Premium plan needed"
         }
       ]
     },
@@ -300,14 +346,26 @@
     {
       "id": "ilt20-2026-final",
       "series": "ILT20 2026-27",
-      "title": "ILT20 Final",
+      "title": "ILT20 Final: Abu Dhabi Knight Riders vs Qualifier 2 winner",
       "format": "t20",
       "kind": "match",
       "start": "2026-12-20T19:30:00+05:00",
       "venue": "Dubai International Stadium",
       "watch": [
         {
-          "p": "ptvsports",
+          "p": "tamasha",
+          "free": null,
+          "rank": 1,
+          "note": "Official streaming partner. Free or paid not confirmed."
+        },
+        {
+          "p": "myco",
+          "free": null,
+          "rank": 2,
+          "note": "Official streaming partner. Free or paid not confirmed."
+        },
+        {
+          "p": "tensports",
           "free": null,
           "note": "On TV in Pakistan"
         },
@@ -381,9 +439,9 @@
       "watch": [
         {
           "p": "tapmad",
-          "free": null,
+          "free": false,
           "rank": 1,
-          "note": "tapmad has this series in Pakistan. Free or paid not confirmed."
+          "note": "tapmad Premium plan needed"
         }
       ]
     },
@@ -432,9 +490,9 @@
       "watch": [
         {
           "p": "tapmad",
-          "free": null,
+          "free": false,
           "rank": 1,
-          "note": "tapmad has this series in Pakistan. Free or paid not confirmed."
+          "note": "tapmad Premium plan needed"
         }
       ]
     },
@@ -450,9 +508,9 @@
       "watch": [
         {
           "p": "tapmad",
-          "free": null,
+          "free": false,
           "rank": 1,
-          "note": "tapmad is showing this series in Pakistan. Free or paid not confirmed."
+          "note": "tapmad Premium plan needed"
         }
       ]
     },
@@ -482,8 +540,14 @@
       "start": "2026-12-26T13:00:00+05:00",
       "end": "2026-12-30T20:00:00+05:00",
       "venue": "SuperSport Park, Centurion",
-      "watch": [],
-      "note": "No official Pakistan broadcaster confirmed yet."
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": false,
+          "rank": 1,
+          "note": "tapmad Premium plan needed"
+        }
+      ]
     },
     {
       "id": "bbl-2026-27-m13",
@@ -530,9 +594,9 @@
       "watch": [
         {
           "p": "tapmad",
-          "free": null,
+          "free": false,
           "rank": 1,
-          "note": "tapmad has this series in Pakistan. Free or paid not confirmed."
+          "note": "tapmad Premium plan needed"
         }
       ]
     },
@@ -681,8 +745,14 @@
       "start": "2027-01-03T13:30:00+05:00",
       "end": "2027-01-07T20:30:00+05:00",
       "venue": "Newlands, Cape Town",
-      "watch": [],
-      "note": "No official Pakistan broadcaster confirmed yet."
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": false,
+          "rank": 1,
+          "note": "tapmad Premium plan needed"
+        }
+      ]
     },
     {
       "id": "ind-zim-2027-odi1",
@@ -707,9 +777,9 @@
       "watch": [
         {
           "p": "tapmad",
-          "free": null,
+          "free": false,
           "rank": 1,
-          "note": "tapmad is showing this series in Pakistan. Free or paid not confirmed."
+          "note": "tapmad Premium plan needed"
         }
       ]
     },
@@ -845,8 +915,14 @@
       "kind": "match",
       "start": "2027-01-10T13:00:00+05:00",
       "venue": "Boland Park, Paarl",
-      "watch": [],
-      "note": "No official Pakistan broadcaster confirmed yet."
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "tapmad has the Tests of this tour in Pakistan. ODIs not confirmed yet."
+        }
+      ]
     },
     {
       "id": "sa-eng-2027-odi2",
@@ -856,8 +932,14 @@
       "kind": "match",
       "start": "2027-01-13T16:30:00+05:00",
       "venue": "Mangaung Oval, Bloemfontein",
-      "watch": [],
-      "note": "No official Pakistan broadcaster confirmed yet."
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "tapmad has the Tests of this tour in Pakistan. ODIs not confirmed yet."
+        }
+      ]
     },
     {
       "id": "sa-eng-2027-odi3",
@@ -867,8 +949,14 @@
       "kind": "match",
       "start": "2027-01-15T13:00:00+05:00",
       "venue": "Mangaung Oval, Bloemfontein",
-      "watch": [],
-      "note": "No official Pakistan broadcaster confirmed yet."
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": null,
+          "rank": 1,
+          "note": "tapmad has the Tests of this tour in Pakistan. ODIs not confirmed yet."
+        }
+      ]
     },
     {
       "id": "pak-ire-2027-odi1",
@@ -972,9 +1060,10 @@
       "watch": [
         {
           "p": "tapmad",
-          "free": null
+          "free": false
         }
-      ]
+      ],
+      "note": "On tapmad with a Premium plan."
     },
     {
       "id": "ind-sl-2026-27",
@@ -983,16 +1072,22 @@
       "watch": [
         {
           "p": "tapmad",
-          "free": null
+          "free": false
         }
-      ]
+      ],
+      "note": "On tapmad with a Premium plan."
     },
     {
       "id": "sa-eng-2026-27",
       "name": "England tour of South Africa (3 Tests, 3 ODIs)",
       "dates": "17 December 2026 to 15 January 2027",
-      "watch": [],
-      "note": "Pakistan broadcaster not confirmed yet."
+      "watch": [
+        {
+          "p": "tapmad",
+          "free": false
+        }
+      ],
+      "note": "The Tests are on tapmad with a Premium plan. ODIs not confirmed yet."
     },
     {
       "id": "ilt20-2026-27",
@@ -1000,7 +1095,15 @@
       "dates": "21 November to 20 December 2026",
       "watch": [
         {
-          "p": "ptvsports",
+          "p": "tamasha",
+          "free": null
+        },
+        {
+          "p": "myco",
+          "free": null
+        },
+        {
+          "p": "tensports",
           "free": null
         },
         {
@@ -1008,7 +1111,7 @@
           "free": null
         }
       ],
-      "note": "On TV in Pakistan on PTV Sports and Geo Super."
+      "note": "Official partners in Pakistan: Tamasha and Myco online, Ten Sports and Geo Super on TV."
     },
     {
       "id": "wi-w-pak-w-2026",
@@ -1026,6 +1129,20 @@
       "id": "ind-zim-2027",
       "name": "Zimbabwe tour of India (3 ODIs)",
       "dates": "3 to 9 January 2027",
+      "watch": [],
+      "note": "Pakistan broadcaster not confirmed yet."
+    },
+    {
+      "id": "nz-sl-2027",
+      "name": "Sri Lanka tour of New Zealand (3 ODIs, 3 T20Is, 2 Tests)",
+      "dates": "16 January to 16 February 2027",
+      "watch": [],
+      "note": "Pakistan broadcaster not confirmed yet."
+    },
+    {
+      "id": "ind-aus-2027",
+      "name": "Australia tour of India (5 Tests)",
+      "dates": "21 January to 3 March 2027",
       "watch": [],
       "note": "Pakistan broadcaster not confirmed yet."
     },
@@ -1112,7 +1229,7 @@
       "name": "HBL PSL 12",
       "dates": "18 March to 2 May 2027",
       "watch": [],
-      "note": "Player auction on 23 January 2027. Streaming and TV partners not announced yet. Last season (PSL 11) was on Tapmad, Tamasha and Myco, and on PTV Sports, A Sports, Geo Super and Ten Sports on TV."
+      "note": "Player auction on 23 January 2027. Walee Technologies holds the Pakistan TV and streaming rights for 2026 to 2029; the apps and channels for this season aren't announced yet. Last season (PSL 11) was on Tapmad, Tamasha and Myco, and on PTV Sports, A Sports, Geo Super and Ten Sports on TV."
     }
   ]
 }
