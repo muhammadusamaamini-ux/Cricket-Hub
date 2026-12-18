@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:50:08+05:00",
+  "updated": "2026-12-18T08:38:43+05:00",
   "note": "",
   "platforms": {
     "tamasha": {
@@ -36,41 +36,6 @@
     }
   },
   "matches": [
-    {
-      "id": "bbl-2026-27-m02",
-      "series": "Big Bash League 2026-27",
-      "title": "BBL, Match 2: Brisbane Heat vs Sydney Sixers",
-      "format": "t20",
-      "kind": "match",
-      "start": "2026-12-15T13:15:00+05:00",
-      "venue": "Brisbane",
-      "watch": [
-        {
-          "p": "tapmad",
-          "free": true,
-          "rank": 1,
-          "note": "Free with ads (SD); HD needs a tapmad plan"
-        }
-      ]
-    },
-    {
-      "id": "wi-w-pak-w-2026-odi1",
-      "series": "Pakistan Women tour of West Indies 2026",
-      "title": "West Indies Women vs Pakistan Women, 1st ODI",
-      "format": "odi",
-      "kind": "match",
-      "start": "2026-12-15T23:00:00+05:00",
-      "venue": "Windsor Park, Roseau, Dominica",
-      "watch": [
-        {
-          "p": "tapmad",
-          "free": null,
-          "rank": 1,
-          "note": "Reported as the Pakistan streamer for this tour's T20Is. ODIs and free/paid not confirmed."
-        }
-      ],
-      "note": "Day/night match (2pm in Dominica)."
-    },
     {
       "id": "bbl-2026-27-m03",
       "series": "Big Bash League 2026-27",
@@ -262,7 +227,7 @@
     {
       "id": "ilt20-2026-q2",
       "series": "ILT20 2026-27",
-      "title": "ILT20 Qualifier 2: Gulf Giants vs Eliminator winner",
+      "title": "ILT20 Qualifier 2: Gulf Giants vs Dubai Capitals",
       "format": "t20",
       "kind": "match",
       "start": "2026-12-18T19:30:00+05:00",
