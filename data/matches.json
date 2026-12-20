@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:38:25+05:00",
+  "updated": "2026-12-20T08:38:11+05:00",
   "note": "",
   "platforms": {
     "tamasha": {
@@ -71,74 +71,6 @@
           "note": "tapmad Premium plan needed"
         }
       ]
-    },
-    {
-      "id": "bbl-2026-27-m04",
-      "series": "Big Bash League 2026-27",
-      "title": "BBL, Match 4: Hobart Hurricanes vs Brisbane Heat",
-      "format": "t20",
-      "kind": "match",
-      "start": "2026-12-17T13:15:00+05:00",
-      "venue": "Hobart",
-      "watch": [
-        {
-          "p": "tapmad",
-          "free": true,
-          "rank": 1,
-          "note": "Free with ads (SD); HD needs a tapmad plan"
-        }
-      ]
-    },
-    {
-      "id": "ilt20-2026-elim",
-      "series": "ILT20 2026-27",
-      "title": "ILT20 Eliminator: MI Emirates vs Dubai Capitals",
-      "format": "t20",
-      "kind": "match",
-      "start": "2026-12-17T19:30:00+05:00",
-      "venue": "Dubai International Stadium",
-      "watch": [
-        {
-          "p": "tamasha",
-          "free": null,
-          "rank": 1,
-          "note": "Official streaming partner. Free or paid not confirmed."
-        },
-        {
-          "p": "myco",
-          "free": null,
-          "rank": 2,
-          "note": "Official streaming partner. Free or paid not confirmed."
-        },
-        {
-          "p": "tensports",
-          "free": null,
-          "note": "On TV in Pakistan"
-        },
-        {
-          "p": "geosuper",
-          "free": null,
-          "note": "On TV in Pakistan"
-        }
-      ]
-    },
-    {
-      "id": "wi-w-pak-w-2026-odi2",
-      "series": "Pakistan Women tour of West Indies 2026",
-      "title": "West Indies Women vs Pakistan Women, 2nd ODI",
-      "format": "odi",
-      "kind": "match",
-      "start": "2026-12-17T23:00:00+05:00",
-      "venue": "Windsor Park, Roseau, Dominica",
-      "watch": [
-        {
-          "p": "tapmad",
-          "free": null,
-          "rank": 1,
-          "note": "Reported as the Pakistan streamer for this tour's T20Is. ODIs and free/paid not confirmed."
-        }
-      ],
-      "note": "West Indies won by 39 runs; series level 1-1"
     },
     {
       "id": "bbl-2026-27-m05",
@@ -273,7 +205,8 @@
           "free": null,
           "note": "On TV in Pakistan"
         }
-      ]
+      ],
+      "note": "Abu Dhabi Knight Riders' first ILT20 final"
     },
     {
       "id": "wi-w-pak-w-2026-odi3",
