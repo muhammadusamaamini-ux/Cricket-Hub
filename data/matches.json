@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:38:11+05:00",
+  "updated": "2026-12-21T08:40:00+05:00",
   "note": "",
   "platforms": {
     "tamasha": {
@@ -71,57 +71,6 @@
           "note": "tapmad Premium plan needed"
         }
       ]
-    },
-    {
-      "id": "bbl-2026-27-m05",
-      "series": "Big Bash League 2026-27",
-      "title": "BBL, Match 5: Melbourne Stars vs Adelaide Strikers",
-      "format": "t20",
-      "kind": "match",
-      "start": "2026-12-18T13:15:00+05:00",
-      "venue": "MCG, Melbourne",
-      "watch": [
-        {
-          "p": "tapmad",
-          "free": true,
-          "rank": 1,
-          "note": "Free with ads (SD); HD needs a tapmad plan"
-        }
-      ]
-    },
-    {
-      "id": "ilt20-2026-q2",
-      "series": "ILT20 2026-27",
-      "title": "ILT20 Qualifier 2: Gulf Giants vs Dubai Capitals",
-      "format": "t20",
-      "kind": "match",
-      "start": "2026-12-18T19:30:00+05:00",
-      "venue": "Sharjah Cricket Stadium",
-      "watch": [
-        {
-          "p": "tamasha",
-          "free": null,
-          "rank": 1,
-          "note": "Official streaming partner. Free or paid not confirmed."
-        },
-        {
-          "p": "myco",
-          "free": null,
-          "rank": 2,
-          "note": "Official streaming partner. Free or paid not confirmed."
-        },
-        {
-          "p": "tensports",
-          "free": null,
-          "note": "On TV in Pakistan"
-        },
-        {
-          "p": "geosuper",
-          "free": null,
-          "note": "On TV in Pakistan"
-        }
-      ],
-      "note": "Gulf Giants won by 50 runs and play the final"
     },
     {
       "id": "bbl-2026-27-m06",
