@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:40:00+05:00",
+  "updated": "2026-12-22T08:50:00+05:00",
   "note": "",
   "platforms": {
     "tamasha": {
@@ -63,40 +63,6 @@
       "start": "2026-12-17T13:00:00+05:00",
       "end": "2026-12-21T20:00:00+05:00",
       "venue": "Wanderers, Johannesburg",
-      "watch": [
-        {
-          "p": "tapmad",
-          "free": false,
-          "rank": 1,
-          "note": "tapmad Premium plan needed"
-        }
-      ]
-    },
-    {
-      "id": "bbl-2026-27-m06",
-      "series": "Big Bash League 2026-27",
-      "title": "BBL, Match 6: Sydney Thunder vs Sydney Sixers",
-      "format": "t20",
-      "kind": "match",
-      "start": "2026-12-19T13:15:00+05:00",
-      "venue": "Sydney",
-      "watch": [
-        {
-          "p": "tapmad",
-          "free": true,
-          "rank": 1,
-          "note": "Free with ads (SD); HD needs a tapmad plan"
-        }
-      ]
-    },
-    {
-      "id": "ind-sl-2026-odi3",
-      "series": "Sri Lanka tour of India 2026-27",
-      "title": "India vs Sri Lanka, 3rd ODI",
-      "format": "odi",
-      "kind": "match",
-      "start": "2026-12-19T13:30:00+05:00",
-      "venue": "Narendra Modi Stadium, Ahmedabad",
       "watch": [
         {
           "p": "tapmad",
